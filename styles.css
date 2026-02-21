@@ -194,3 +194,15 @@
 .tr-status.loading {
   animation: tr-pulse 1.5s ease-in-out infinite;
 }
+
+.tr-status-icon {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+}
+
+.tr-status-icon svg {
+  width: 14px;
+  height: 14px;
+  stroke-width: 2;
+}

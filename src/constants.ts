@@ -1,0 +1,1 @@
+export const VIEW_TYPE = "ollama-translator-view";
